@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1DCD426D-7FFB-4F0F-96BD-65AF4CF0D9CD}|KoneksiDatabase\\KoneksiDatabase.csproj|C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\koneksidatabase\\crystalreport1.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{1DCD426D-7FFB-4F0F-96BD-65AF4CF0D9CD}|KoneksiDatabase\\KoneksiDatabase.csproj|solutionrelative:koneksidatabase\\crystalreport1.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DCD426D-7FFB-4F0F-96BD-65AF4CF0D9CD}|KoneksiDatabase\\KoneksiDatabase.csproj|C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\koneksidatabase\\frmpengguna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1DCD426D-7FFB-4F0F-96BD-65AF4CF0D9CD}|KoneksiDatabase\\KoneksiDatabase.csproj|solutionrelative:koneksidatabase\\frmpengguna.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DCD426D-7FFB-4F0F-96BD-65AF4CF0D9CD}|KoneksiDatabase\\KoneksiDatabase.csproj|C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\koneksidatabase\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1DCD426D-7FFB-4F0F-96BD-65AF4CF0D9CD}|KoneksiDatabase\\KoneksiDatabase.csproj|solutionrelative:koneksidatabase\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1DCD426D-7FFB-4F0F-96BD-65AF4CF0D9CD}|KoneksiDatabase\\KoneksiDatabase.csproj|C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\koneksidatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1DCD426D-7FFB-4F0F-96BD-65AF4CF0D9CD}|KoneksiDatabase\\KoneksiDatabase.csproj|solutionrelative:koneksidatabase\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmPengguna.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\KoneksiDatabase\\FrmPengguna.cs",
+              "RelativeDocumentMoniker": "KoneksiDatabase\\FrmPengguna.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\KoneksiDatabase\\FrmPengguna.cs [Design]",
+              "RelativeToolTip": "KoneksiDatabase\\FrmPengguna.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T01:41:50.943Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CrystalReport1.rpt",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\KoneksiDatabase\\CrystalReport1.rpt",
+              "RelativeDocumentMoniker": "KoneksiDatabase\\CrystalReport1.rpt",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\KoneksiDatabase\\CrystalReport1.rpt",
+              "RelativeToolTip": "KoneksiDatabase\\CrystalReport1.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPdSURBVDhPrZRbaBxVGMf/c9nd2Vuyu9nN5m7aStI2oWtSCBgtWgj10oe2D2Le1FRRBBEk\u002BCJo8amIIL5U0BfFF6mFalOs0CdrWqhJNkmTUEyyzaXuJpvsdXZ2dnauntmdbJvEvvkb/pxvZr7vP\u002Bec\u002BTj4XzEMg7LCCj39z7/y6vC7n1m3T2RtaWHi8ncXP7Bud8FaYwVPnS94pPeZgcihIBiGBkWuvfyzXcC0P9SsKrJ08\u002Br3XxbymaT1qgJjjRXaOrsiz518\u002BdyJSCv8Xid8HgcCXo7Ej1QQZciGrf7EswN9W\u002BlMLpva3hCLfNayAG2NNcw50RSFYklBtiAhs0diWYXXZcfxo23O4fMfXewbHHrNWx8IV6v/w7AGcSa\u002B\u002B0VebeVEXBuPgSezPT383qdDZ98YrRY9YYYmDKlm6KpkWsLvxhg2qTjaw14M9rRg4EgTBntbcKCtwel2OzmrbLchRUxoYmBe5kjTNAS6gHvGLK4LV/FD/lssUBMIB9xosuThbOSjj2z2GJr7txNTyGgpLGl/Y5G6j/viPH4VruAX4WfMKzOVD5qzN/Meh2ZcjRxRHZGPste7dIOGphuQjCKiUhTjpXFojAyH7oCmabjJ38Cl9FfIKCkYlLbPkG0\u002Bc/lFQI\u002BQOEg1cpGlDYP8TQVjxetYLi9DhYZcKYdCloeqqSQViKYn8f7GCL4\u002BdolsjrPqZMF\u002B8\u002BExV1lRfGleaY5tlP0zqzIu/JQC6\u002BtCOryCXDgKw6OD1hhIs2WU4xI6mjsx\u002BvrHaORCyFCCZVWFVgtri7qw/mebt3Br4BC73NPBIZGWEVsM4uFsL9KrByGyAkkkWxFX0cf24/zRt/FC6CQ8Ns\u002B\u002BJTM5tX47OrOwSp6vdbb6Q4c73Kc4O4tYUkN6MwRKDsLuT0HMJ/CU1I43B0bw1tBIxcjUZlpAdGpqYvavWzcqhrH524jN39FFxVZk65qebm1uOHeqP4BkXsc2r0NM\u002BWE8OAy7L4rPX/oEZyJnwZI22WmvZKaE6ejkxPTdqmGtbebu/oa529dgt7FwO\u002B3obnGgI2iDi2PgdzRg9MAFdLl6YZBcilSZKzXbj5whtVYzqRlKRR6lYp4kUzBbJ1cCNFJZ72Hhd9sRtIXB6nboul5b7uPaoWZoompAtghMLEuIZwxyhDFoD9LoDqvI8SISKQFxcnytb/E1lWS1cpjssOs8pGiGVw37yty61Ej\u002BC9cZouBlVTHoKKTWE7liOsvL0EpaucSbK6\u002BR2kqsWeFuw5YAN336eOCLsqK\u002BIxSl7rwgI54UZhaWtn9cXElOKqr28N6dMX7qjyuKVbIH4F/CwpxOdjf1iQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-04-14T01:15:57.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\KoneksiDatabase\\FrmMain.cs",
+              "RelativeDocumentMoniker": "KoneksiDatabase\\FrmMain.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\KoneksiDatabase\\FrmMain.cs [Design]",
+              "RelativeToolTip": "KoneksiDatabase\\FrmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T01:16:57.11Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\KoneksiDatabase\\Form1.cs",
+              "RelativeDocumentMoniker": "KoneksiDatabase\\Form1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\KoneksiDatabase\\KoneksiDatabase\\Form1.cs [Design]",
+              "RelativeToolTip": "KoneksiDatabase\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T00:17:05.874Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
